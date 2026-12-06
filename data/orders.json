@@ -1,0 +1,189 @@
+[
+  {
+    "id": "CG-501",
+    "customer": "Abena Darko",
+    "customerType": "Regular",
+    "area": "Osu",
+    "date": "2026-12-01",
+    "lines": [
+      { "product": "Oraimo 20000mAh power bank", "qty": 1, "price": 350.00 },
+      { "product": "iPhone screen guard", "qty": 2, "price": 60.00 }
+    ]
+  },
+  {
+    "id": "CG-502",
+    "customer": "Adjoa Ansah",
+    "customerType": "Student",
+    "area": "Madina",
+    "date": "2026-12-01",
+    "lines": [
+      { "product": "Type-C fast charger", "qty": 1, "price": 120.00 },
+      { "product": "Phone pouch", "qty": 1, "price": 45.00 }
+    ]
+  },
+  {
+    "id": "CG-503",
+    "customer": "Kojo Frimpong",
+    "customerType": "Regular",
+    "area": "Kasoa",
+    "date": "2026-12-01",
+    "lines": [
+      { "product": "Bluetooth earbuds", "qty": 2, "price": 450.00 },
+      { "product": "Oraimo 20000mAh power bank", "qty": 1, "price": 350.00 }
+    ]
+  },
+  {
+    "id": "CG-504",
+    "customer": "Nana Adjei",
+    "customerType": "Regular",
+    "area": "Circle",
+    "date": "2026-12-02",
+    "lines": [
+      { "product": "64GB memory card", "qty": 2, "price": 95.00 },
+      { "product": "Car charger", "qty": 1, "price": 85.00 }
+    ]
+  },
+  {
+    "id": "CG-505",
+    "customer": "Abena Darko",
+    "customerType": "Regular",
+    "area": "Pickup",
+    "date": "2026-12-02",
+    "lines": [
+      { "product": "Bluetooth earbuds", "qty": 1, "price": 450.00 }
+    ]
+  },
+  {
+    "id": "CG-506",
+    "customer": "Selorm Agbeko",
+    "customerType": "Student",
+    "area": "Osu",
+    "date": "2026-12-02",
+    "lines": [
+      { "product": "iPhone screen guard", "qty": 1, "price": 60.00 },
+      { "product": "Phone pouch", "qty": 2, "price": 45.00 }
+    ]
+  },
+  {
+    "id": "CG-513",
+    "customer": "   ",
+    "customerType": "Regular",
+    "area": "Tema",
+    "date": "2026-12-02",
+    "lines": [
+      { "product": "Car charger", "qty": 1, "price": 85.00 }
+    ]
+  },
+  {
+    "id": "CG-507",
+    "customer": "Adjoa Ansah",
+    "customerType": "Student",
+    "area": "Circle",
+    "date": "2026-12-03",
+    "lines": [
+      { "product": "Bluetooth earbuds", "qty": 1, "price": 450.00 }
+    ]
+  },
+  {
+    "id": "CG-508",
+    "customer": "Abena Darko",
+    "customerType": "Regular",
+    "area": "Madina",
+    "date": "2026-12-03",
+    "lines": [
+      { "product": "Type-C fast charger", "qty": 2, "price": 120.00 },
+      { "product": "iPhone screen guard", "qty": 1, "price": 60.00 }
+    ]
+  },
+  {
+    "id": "CG-514",
+    "customer": "Kojo Frimpong",
+    "customerType": "Regular",
+    "area": "Circle",
+    "date": "2026-12-03",
+    "lines": [
+      { "product": "Phone pouch", "qty": 1, "price": "fifty" }
+    ]
+  },
+  {
+    "customer": "Nana Adjei",
+    "customerType": "Regular",
+    "area": "Circle",
+    "date": "2026-12-04",
+    "lines": [
+      { "product": "Type-C fast charger", "qty": 0, "price": 120.00 },
+      { "product": "Car charger", "qty": 1, "price": -20.00 }
+    ]
+  },
+  {
+    "id": "CG-509",
+    "customer": "Mawuli Tetteh",
+    "customerType": "Regular",
+    "area": "Kasoa",
+    "date": "2026-12-04",
+    "lines": [
+      { "product": "Car charger", "qty": 1, "price": 85.00 },
+      { "product": "64GB memory card", "qty": 1, "price": 95.00 }
+    ]
+  },
+  {
+    "id": "CG-510",
+    "customer": "Adjoa Ansah",
+    "customerType": "Student",
+    "area": "Pickup",
+    "date": "2026-12-04",
+    "lines": [
+      { "product": "Oraimo 20000mAh power bank", "qty": 1, "price": 350.00 },
+      { "product": "Type-C fast charger", "qty": 1, "price": 120.00 }
+    ]
+  },
+  {
+    "id": "CG-515",
+    "customer": "Mawuli Tetteh",
+    "customerType": "VIP",
+    "area": "Osu",
+    "date": "2026-12-32",
+    "lines": [
+      { "product": "Phone pouch", "qty": 3, "price": 45.00 }
+    ]
+  },
+  {
+    "id": "CG-511",
+    "customer": "Selorm Agbeko",
+    "customerType": "Student",
+    "area": "Osu",
+    "date": "2026-12-05",
+    "lines": [
+      { "product": "Oraimo 20000mAh power bank", "qty": 3, "price": 350.00 }
+    ]
+  },
+  {
+    "id": "CG-512",
+    "customer": "Mawuli Tetteh",
+    "customerType": "Regular",
+    "area": "Circle",
+    "date": "2026-12-05",
+    "lines": [
+      { "product": "Phone pouch", "qty": 1, "price": 45.00 },
+      { "product": "iPhone screen guard", "qty": 1, "price": 60.00 }
+    ]
+  },
+  {
+    "id": "CG-505",
+    "customer": "Kojo Frimpong",
+    "customerType": "Regular",
+    "area": "Madina",
+    "date": "2026-12-05",
+    "lines": [
+      { "product": "64GB memory card", "qty": 1, "price": 95.00 }
+    ]
+  },
+  {
+    "id": "CG-516",
+    "customer": "Selorm Agbeko",
+    "customerType": "Student",
+    "area": "Pickup",
+    "date": "2026-12-05",
+    "lines": []
+  }
+]
